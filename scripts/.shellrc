@@ -1,6 +1,6 @@
 # shell script that must be added to .zshrc or .bashrc
 
 SCRIPT_DIR="$(dirname "$(readlink -f "$0")")"
-source $SCRIPT_DIR/aliases
+source /home/alikhil/repos/configs/scripts/aliases
 
 export PATH=$PATH:$SCRIPT_DIR/bin
